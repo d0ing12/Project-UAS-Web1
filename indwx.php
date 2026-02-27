@@ -1,1 +1,0 @@
-<a href="laporan.php" style="display: inline-block; margin-bottom: 15px; padding: 8px 15px; background: #17a2b8; color: white; text-decoration: none; border-radius: 4px;">Lihat Laporan Penjualan</a>
